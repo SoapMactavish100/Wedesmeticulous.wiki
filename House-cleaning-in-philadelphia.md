@@ -1,1 +1,0 @@
-If you are looking for cleaning services than you do not need to be worried at all because our site is here to help you manage your house chores. We provide [house cleaning in philadelphia](https://wedesmeticulous.com/home-cleaning-service-in-philadelphia/) as we have a clear idea how much it is difficult to find an external help for cleaning.
